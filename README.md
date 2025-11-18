@@ -30,6 +30,9 @@ The model simulates genetic admixture among three ancestral populations arranged
 - **100 biallelic SNPs**: Single nucleotide polymorphisms
 - **Symmetric admixture**: Equal migration rates between populations
 
+### Real-world Examples
+A common real-world example of a three-way admixed population is Hispanics/Latinos, who derive ancestry in various proportions from African, Native American, and European populations. This can be visualized using triangle plots, which illustrate the proportion of ancestry for each individual.
+
 ### Mathematical Framework
 
 The hierarchical Bayesian model includes:
